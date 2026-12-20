@@ -1,6 +1,6 @@
 # Userscripts
 
-Adachi 的用户脚本（Tampermonkey / 油猴）合集，主要用于 [Bangumi](https://bgm.tv/) 与 [U2](https://u2.dmhy.org/)。
+Adachi 的用户脚本（Tampermonkey / 油猴）合集，主要用于 [Bangumi](https://bgm.tv/)、[U2](https://u2.dmhy.org/) 与 [X](https://x.com/)。
 
 ## 脚本一览
 
@@ -12,6 +12,7 @@ Adachi 的用户脚本（Tampermonkey / 油猴）合集，主要用于 [Bangumi]
 | [BangumiDropdownReorder](./BangumiDropdownReorder/) | 将 bgm.tv 维基页面的下拉列表按首字母重排序 | `ReplaceDropdownListsForBangumi.js` |
 | [BangumiCleaner](./BangumiCleaner/) | 清理 bgm.tv 的时间线/条目，批量删除回复 | `BangumiCleaner.user.js`、`BangumiCommentCleaner.user.js` |
 | [BangumiLazyPreviewLink](./BangumiLazyPreviewLink/) | 自动替换站内链接为标题（懒加载预览） | `BangumiLazyPreview.user.js`、`BangumiLazyPreviewLinkForWiki.user.js` |
+| [x-like-repost](./x-like-repost/) | X（Twitter）点赞后自动转帖，兼容新旧 UI | `x-like-repost.user.js` |
 
 ## 安装
 
